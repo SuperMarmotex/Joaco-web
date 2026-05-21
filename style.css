@@ -1,0 +1,22 @@
+h1 {
+    color: rgb(93, 93, 216);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    margin: 15px;
+    padding: 15%;
+    background-color: antiquewhite;
+
+}
+
+p {
+    color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 30%;
+    background-color: rgb(124, 122, 122);
+
+}
+
+h2, h3, h4, h5, h6 {
+    font-size: 40px;
+    color: brown;
+
+}
